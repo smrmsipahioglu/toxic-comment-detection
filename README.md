@@ -2,10 +2,6 @@
 
 Classifies English online comments as toxic or non-toxic with an LSTM network, and explores their sentiment with VADER.
 
-MSc course project, Computer Engineering, Istanbul Medipol University.
-
-> The notebook output contains offensive words taken from the dataset.
-
 ## Data
 
 A small subset (1,465 comments: 753 toxic, 712 non-toxic) of the public Jigsaw Toxic Comment Classification dataset, made of Wikipedia talk-page comments. The files are not included; see [`data/README.md`](data/README.md).
